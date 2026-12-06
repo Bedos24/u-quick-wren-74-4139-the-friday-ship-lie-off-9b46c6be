@@ -7,9 +7,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const SETUP: string = "It's Friday, the tests are green on my branch,";
-const DEFLECTION: string = "and whatever breaks over the weekend";
+const DEFLECTION: string = "and whatever breaks this weekend";
 const LIE: string = "is Monday-me's problem —";
-const PUNCHLINE: string = "a totally different person.";
+const PUNCHLINE: string = "someone else entirely.";
 
 function renderLine(): string {
   return [SETUP, DEFLECTION, LIE, PUNCHLINE].join(" ");
